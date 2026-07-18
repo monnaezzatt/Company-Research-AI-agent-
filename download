@@ -1,0 +1,10 @@
+.env
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+cache/*.json
+logs/*.log
+output/*/
+!cache/.gitkeep
+!logs/.gitkeep
+!output/.gitkeep
